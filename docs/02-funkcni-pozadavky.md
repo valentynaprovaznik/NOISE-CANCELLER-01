@@ -4,13 +4,13 @@ title: Analýza funkčních požadavků
 ---
 # 2. Analýza funkčních požadavků
 
-**Projekt:** NOISE-CANCELLER-01 · **Předmět:** experimentální předzpracování biologických signálů · **Verze dokumentace:** 1.1 (prosinec 2026).
+**Projekt:** NOISE-CANCELLER-01 · **Předmět:** experimentální předzpracování biologických signálů · **Verze dokumentace:** 1.2 (prosinec 2026).
 
 ## 2.1 Vymezení problému
 
 Biologické signály s nízkou amplitudou mohou být při měření zatíženy úzkopásmovou periodickou interferencí. U EKG se často sleduje síťové rušení v okolí 50 Hz. Jednoduchá frekvenční zádrž může ovlivnit i užitečné složky signálu. Cílem řešení je vytvořit výzkumný softwarový nástroj, který modeluje periodickou interferenci rekurzivně generovanými harmonickými referencemi, průběžně upravuje váhy modelu a odhadnuté rušení odečítá.
 
-Tento software je implementací **matematicky opravené APNC IIIa**. Netvrdí úplnou rekonstrukci původní disertace, ani neobsahuje odlišný algoritmus připravovaného vynálezu.
+Tento software je implementací algoritmu NOISE-CANCELLER-01.
 
 ## 2.2 Účastníci a scénáře použití
 
