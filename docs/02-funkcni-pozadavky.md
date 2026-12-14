@@ -8,6 +8,7 @@ title: Analýza funkčních požadavků
 Program má z měřeného biologického signálu odhadovat úzkopásmovou periodickou interferenci a odečítat ji bez externího synchronizovaného síťového referenčního měření. Cílovou skupinou jsou výzkumní pracovníci v digitálním zpracování signálů.
 
 ## Funkční požadavky
+
 | ID | Požadavek | Ověření |
 |---|---|---|
 | F01 | Přijímat konečnou posloupnost reálných čísel a údaj o vzorkování. | Test validace vstupu |
