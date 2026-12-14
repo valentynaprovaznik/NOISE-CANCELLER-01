@@ -4,11 +4,11 @@ title: Programátorská dokumentace
 ---
 # 4. Programátorská dokumentace
 
-**NOISE-CANCELLER-01**, opravená APNC IIIa · verze dokumentace 1.1 (prosinec 2026).
+**NOISE-CANCELLER-01** · verze dokumentace 1.1 (prosinec 2026).
 
 ## 4.1 Určení a technologický základ
 
-Projekt poskytuje kontrolovatelnou referenční implementaci algoritmu APNC IIIa v Pythonu. Používá NumPy pro číselná pole a základní matematické funkce; SciPy je potřeba pouze pro demonstrační či validační načítání MAT souborů. Vlastní filtr není sestaven z knihovního FIR/IIR filtru; referenční rezonátory a adaptační aktualizace jsou explicitně zapsány v kódu.
+Projekt poskytuje kontrolovatelnou referenční implementaci adaptivního digitálního rezonátoru v Pythonu. Používá NumPy pro číselná pole a základní matematické funkce; SciPy je potřeba pouze pro demonstrační či validační načítání MAT souborů. Vlastní filtr není sestaven z knihovního FIR/IIR filtru; referenční rezonátory a adaptační aktualizace jsou explicitně zapsány v kódu.
 
 **Zdroj:** [`noise_canceller/apnc_iiia.py`](https://github.com/valentynaprovaznik/NOISE-CANCELLER-01/blob/main/noise_canceller/apnc_iiia.py).
 
@@ -17,7 +17,7 @@ Projekt poskytuje kontrolovatelnou referenční implementaci algoritmu APNC IIIa
 | Cesta | Úloha |
 |---|---|
 | `noise_canceller/__init__.py` | Export veřejného API. |
-| `noise_canceller/apnc_iiia.py` | Konfigurace, výpočet a validace APNC IIIa. |
+| `noise_canceller/apnc_iiia.py` | Konfigurace, výpočet a validace adaptivního filtru. |
 | `examples/demo.py` | Deterministické vytvoření syntetického signálu a export CSV. |
 | `examples/verify_recordings.py` | Volitelný experiment s uživatelem poskytnutými MAT soubory specifického schématu. |
 | `tests/test_apnc.py` | Vstupní a funkční jednotkové testy. |
@@ -143,7 +143,7 @@ Při ladění ukládejte parametry a minimální syntetický reprodukční pří
 
 Oddělenými budoucími úlohami jsou standardizovaný import biologických dat, verzovaná konfigurace experimentů, benchmarking běhové doby, širší parametrické testy a ochrana před atypickými numerickými případy. Tyto funkce **nejsou vydávány za již implementované**.
 
-Pokud vývojář změní rekurze, musí aktualizovat technický popis, matematický test i validační záznamy. Nepublikujte neveřejná osobní nebo výzkumná data; historické části disertace nepřipojujte bez ověření právního režimu.
+Pokud vývojář změní rekurze, musí aktualizovat technický popis, matematický test i validační záznamy. Nepublikujte neveřejná osobní nebo výzkumná data; nepřipojujte dokumenty třetích stran bez ověření práv k jejich zveřejnění.
 
 ## 4.10 Práva a omezení užívání
 
