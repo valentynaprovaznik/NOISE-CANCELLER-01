@@ -4,7 +4,7 @@ title: Ověření funkčnosti
 ---
 # 5. Popis ověření funkčnosti softwaru
 
-**NOISE-CANCELLER-01 · opravená APNC IIIa · protokol verze 1.1 · prosinec 2026**
+**NOISE-CANCELLER-01 · protokol verze 1.1 · prosinec 2026**
 
 ## 5.1 Cíl a hranice ověření
 
