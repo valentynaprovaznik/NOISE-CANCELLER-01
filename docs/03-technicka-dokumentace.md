@@ -4,7 +4,7 @@ title: Technická dokumentace
 ---
 # 3. Technická dokumentace
 
-**NOISE-CANCELLER-01:** matematicky opravená implementace APNC IIIa pro experimentální potlačování periodického rušení v biologických signálech. Verze dokumentace 1.1 (prosinec 2026).
+**NOISE-CANCELLER-01:** implementace adaptivního digitálního rezonátoru pro experimentální potlačování periodického rušení v biologických signálech. Verze dokumentace 1.1 (prosinec 2026).
 
 ## 3.1 Účel technického řešení
 
@@ -71,7 +71,7 @@ v[n] = w0[n]*yc[n] + w1[n]*ys[n]
 e[n] = d[n] - v[n]
 ```
 
-## 3.5 Opravené citlivostní rovnice APNC IIIa
+## 3.5 Citlivostní rovnice adaptivního rezonátoru
 
 Při formálním uvažování stejného aditivního posunu celé historie koeficientů `c[k] + theta` (pro `k <= n`) a pevných počátečních stavech vznikají derivováním rekurzí vzhledem k `theta` **buzené** citlivostní rekurze:
 
@@ -153,10 +153,8 @@ Každému vstupnímu vzorku odpovídá konečný počet skalárních operací; �
 
 Kontrola `max_state` zachytí některé scénáře numerické divergence; nezaručuje stabilitu před překročením mezí. Parametry `mu`, `beta` jsou nenormalizované a mohou být citlivé na amplitudové měřítko. Veškeré klinické použití vyžaduje samostatnou validaci.
 
-## 3.11 Původ matematického modelu a vymezení novosti
+## 3.11 Charakter implementace a ověřitelnost
 
-Základem je rodina metod APNC z disertační práce (1996). V souhrnné tabulce původního textu došlo k nesouladu s buzenými derivacemi uvedenými v detailním odvození; v NOISE-CANCELLER-01 jsou použity **matematicky konzistentní buzené vztahy**. Program je experimentální implementace, jejíž samostatná výzkumná novost podle pravidel RIV musí být posouzena zvlášť. Samotné doplnění správných derivačních členů automaticky neprokazuje celosvětovou novost výsledku.
-
-**Vyloučení:** tento repozitář neobsahuje APNC IIIb 2 ani implementaci jakéhokoli neveřejného návrhu pro budoucí patent.
+NOISE-CANCELLER-01 implementuje dvojici rekurzivně generovaných referenčních signálů, adaptivní váhování a **matematicky konzistentní buzené citlivostní vztahy**. Technický popis obsahuje definice stavu, inicializaci, aktualizační rovnice a pořadí operací, aby bylo možné chování softwaru nezávisle posoudit a ověřit. Výzkumnou novost výsledku podle pravidel RIV je nutné posoudit samostatně od jeho funkčnosti.
 
 [Úvod](index.html) | [Programátorská dokumentace](04-programatorska-dokumentace.html)
