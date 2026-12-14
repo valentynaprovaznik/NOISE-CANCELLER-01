@@ -121,6 +121,6 @@ Platí `fs > 2*(nominal_hz + track_span_hz)` a `nominal_hz > track_span_hz > 0`.
 
 ## 1.10 Bezpečnost dat a právní režim
 
-Nevkládejte do veřejného repozitáře pacientská data ani neveřejné soubory disertace. Data pro výzkumné zpracování musí mít odpovídající právní titul a režim ochrany. Zdrojový kód je veřejně čitelný, ale **není tím automaticky udělena open-source licence**; viz soubor `LICENSE` a rozhodnutí vlastníka práv.
+Nevkládejte do veřejného repozitáře pacientská ani jiná neveřejná výzkumná data. Data pro výzkumné zpracování musí mít odpovídající právní titul a režim ochrany. Zdrojový kód je veřejně čitelný, ale **není tím automaticky udělena open-source licence**; viz soubor `LICENSE` a rozhodnutí vlastníka práv.
 
 [Úvod](index.html) | [Analýza funkčních požadavků](02-funkcni-pozadavky.html)
