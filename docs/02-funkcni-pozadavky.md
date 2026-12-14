@@ -29,7 +29,7 @@ Tento software je implementací algoritmu NOISE-CANCELLER-01.
 | F03 | Generovat dvě referenční sekvence rekurencí druhého řádu se společným koeficientem. | Stav dvojice referenčních větví. | Inspekce implementace a test sinusoidy. |
 | F04 | Vypočítat odhad rušení jako součet referencí vážených koeficienty. | `estimated_interference`. | Ověření identity `cleaned = input − estimated_interference`. |
 | F05 | Aktualizovat dvě amplitudové váhy podle chyby odhadu. | Aktualizovaný stav vah pro další vzorek. | Kontrola rovnic a experimentu. |
-| F06 | Vypočítat buzené citlivostní rekurze opravené APNC IIIa. | Pomocný pseudogradientní člen. | Konečné diference při společném posunu historie koeficientů. |
+| F06 | Vypočítat buzené citlivostní rekurze frekvenčního parametru. | Pomocný pseudogradientní člen. | Konečné diference při společném posunu historie koeficientů. |
 | F07 | Aktualizovat společný koeficient rezonátoru v povoleném intervalu. | Nový koeficient a interní frekvenční stopa. | Kontrola kódu; test mezí a konečnosti. |
 | F08 | Vrátit reziduum, odhad rušení a stopu interního koeficientu převedeného do Hz. | Struktura `APNCResult`. | Test tvarů výstupů. |
 | F09 | Odmítnout konfiguraci porušující nastavené Nyquistovo omezení nebo záporné adaptační kroky. | `ValueError`. | Jednotkový test pro nevhodné `fs`. |
@@ -74,10 +74,10 @@ Tento software je implementací algoritmu NOISE-CANCELLER-01.
 
 ## 2.7 Výslovně nepožadované vlastnosti
 
-Program není certifikovaným zdravotnickým softwarem. Nepodporuje vícesvodovou společnou adaptaci, automatické určení všech typů rušení, práci se streamem v reálném čase, garanci zachování QRS/ST/T morfologie ani všeobecně robustní sledování nenominální frekvence. APNC IIIb 2 a pásmová filtrace adaptační chyby nejsou součástí tohoto výsledku.
+Program není certifikovaným zdravotnickým softwarem. Nepodporuje vícesvodovou společnou adaptaci, automatické určení všech typů rušení, práci se streamem v reálném čase, garanci zachování QRS/ST/T morfologie ani všeobecně robustní sledování nenominální frekvence. Samostatná pásmová filtrace adaptační chyby není součástí tohoto výsledku.
 
 ## 2.8 Kritéria změnového řízení
 
-Rozšíření veřejného rozhraní vyžaduje úpravu příručky a testů. Změna adaptačních rekurzí vyžaduje nový matematický rozbor a regresní experiment. Každý veřejný validační údaj musí být svázán s konkrétním kódem, parametry, definicí metriky a původem dat. Publikace nesmí zahrnovat neveřejné záznamy ani nechráněné výsledky určené pro případnou patentovou přihlášku.
+Rozšíření veřejného rozhraní vyžaduje úpravu příručky a testů. Změna adaptačních rekurzí vyžaduje nový matematický rozbor a regresní experiment. Každý veřejný validační údaj musí být svázán s konkrétním kódem, parametry, definicí metriky a původem dat. Publikace nesmí zahrnovat neveřejné záznamy ani jiné informace bez oprávnění ke zveřejnění.
 
 [Úvod](index.html) | [Technická dokumentace](03-technicka-dokumentace.html)
