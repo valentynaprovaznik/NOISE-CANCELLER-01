@@ -1,0 +1,3 @@
+Synthetic scenario: 500 Hz; 10 s; 50 Hz tone, amplitude 0.2; mu=0.002; beta=1e-6
+RMSE pre=0.1414214; post=0.0056578; ratio dB=27.957
+Metrics exclude initial 2 s. Data are arbitrary units and not clinical.
