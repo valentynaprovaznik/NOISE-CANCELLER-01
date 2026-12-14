@@ -4,13 +4,13 @@ title: Uživatelská příručka
 ---
 # 1. Uživatelská příručka
 
-**NOISE-CANCELLER-01 — Software pro adaptivní potlačování rušení v biologických signálech**
+**NOISE-CANCELLER-01 – Software pro adaptivní potlačování rušení v biologických signálech**
 
-Verze dokumentace: 1.1 · prosinec 2026 · výzkumný software, nikoliv zdravotnický prostředek.
+Verze dokumentace: 1.2 · prosinec 2026 · výzkumný software, nikoliv zdravotnický prostředek.
 
 ## 1.1 Účel, princip použití a cílová skupina
 
-Program slouží k experimentálnímu předzpracování jednorozměrných digitalizovaných biologických signálů s úzkopásmovou periodickou interferencí. Typickým příkladem je interference elektrické sítě o nominální frekvenci 50 Hz v EKG. Algoritmus **APNC IIIa – matematicky opravená varianta** odhaduje periodickou složku ze samotného vstupu a tento odhad odečítá. Nevyžaduje samostatně naměřenou síťovou referenci.
+Program slouží k experimentálnímu předzpracování jednorozměrných digitalizovaných biologických signálů s úzkopásmovou periodickou interferencí. Typickým příkladem je interference elektrické sítě o nominální frekvenci 50 Hz v EKG. Algoritmus **NOISE-CANCELLER-01** odhaduje periodickou složku ze samotného vstupu a tento odhad odečítá. Nevyžaduje samostatně naměřenou síťovou referenci.
 
 Primární uživatel: pracovník výzkumu a vývoje se znalostí vzorkování a digitálního zpracování signálů. Program neprovádí klinickou interpretaci, diagnostiku, detekci arytmií ani automatickou kontrolu zachování morfologie EKG.
 
