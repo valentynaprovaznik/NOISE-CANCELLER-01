@@ -2,7 +2,7 @@
 
 **Software pro adaptivní potlačování rušení v biologických signálech**
 
-Research implementation of the mathematically corrected APNC IIIa algorithm. The source code and documentation are intended for experimental biomedical signal processing, particularly ECG power-line interference. **APNC IIIb 2 is not included.**
+Research software implementing an adaptive digital resonator for experimental biomedical signal preprocessing, particularly suppression of periodic power-line interference in ECG.
 
 ## Dokumentace výsledku R – Software
 1. [Uživatelská příručka](docs/01-uzivatelska-prirucka.md)
@@ -20,6 +20,6 @@ python -m unittest discover -s tests -v
 python -m examples.demo
 ```
 
-Experimentální software není zdravotnickým prostředkem a není určen ke klinickému rozhodování. Historické experimenty z disertace nejsou nezávislou validací opraveného algoritmu.
+Experimentální software není zdravotnickým prostředkem a není určen ke klinickému rozhodování. Uvedené výsledky ověřování se vztahují pouze na popsané zkušební podmínky.
 
 Práva k software a podmínky jeho využití musí potvrdit příslušný vlastník práv. Zveřejnění kódu samo o sobě neuděluje open-source licenci.
