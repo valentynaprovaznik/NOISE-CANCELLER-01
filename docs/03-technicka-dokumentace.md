@@ -142,7 +142,7 @@ Důležité je neaktualizovat koeficient mezi výpočtem referencí a výpočtem
 
 `APNCConfig` je neměnná datová třída s `fs`, `nominal_hz`, `mu`, `beta`, `track_span_hz` a `max_state`. `APNCResult` obsahuje tři pole a dvě skalární souhrnné hodnoty. Hlavní veřejná funkce má signaturu `cancel_ecg(input_signal, config: APNCConfig) -> APNCResult`.
 
-- Výpočetní jádro: [`noise_canceller/apnc_iiia.py`](https://github.com/valentynaprovaznik/NOISE-CANCELLER-01/blob/main/noise_canceller/apnc_iiia.py).
+- Výpočetní jádro: [zdrojový modul výpočetního jádra](https://github.com/valentynaprovaznik/NOISE-CANCELLER-01/tree/main/noise_canceller).
 - Syntetický model: [`examples/demo.py`](https://github.com/valentynaprovaznik/NOISE-CANCELLER-01/blob/main/examples/demo.py).
 - Kontrola na interních MAT souborech: [`examples/verify_recordings.py`](https://github.com/valentynaprovaznik/NOISE-CANCELLER-01/blob/main/examples/verify_recordings.py).
 - Automatické testy: adresář [`tests/`](https://github.com/valentynaprovaznik/NOISE-CANCELLER-01/tree/main/tests).
