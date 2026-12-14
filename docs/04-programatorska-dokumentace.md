@@ -10,14 +10,14 @@ title: Programátorská dokumentace
 
 Projekt poskytuje kontrolovatelnou referenční implementaci adaptivního digitálního rezonátoru v Pythonu. Používá NumPy pro číselná pole a základní matematické funkce; SciPy je potřeba pouze pro demonstrační či validační načítání MAT souborů. Vlastní filtr není sestaven z knihovního FIR/IIR filtru; referenční rezonátory a adaptační aktualizace jsou explicitně zapsány v kódu.
 
-**Zdroj:** [`noise_canceller/apnc_iiia.py`](https://github.com/valentynaprovaznik/NOISE-CANCELLER-01/blob/main/noise_canceller/apnc_iiia.py).
+**Zdroj:** [zdrojový modul výpočetního jádra](https://github.com/valentynaprovaznik/NOISE-CANCELLER-01/tree/main/noise_canceller).
 
 ## 4.2 Struktura projektu
 
 | Cesta | Úloha |
 |---|---|
 | `noise_canceller/__init__.py` | Export veřejného API. |
-| `noise_canceller/apnc_iiia.py` | Konfigurace, výpočet a validace adaptivního filtru. |
+| Výpočetní modul ve složce `noise_canceller/` | Konfigurace, výpočet a validace adaptivního filtru. |
 | `examples/demo.py` | Deterministické vytvoření syntetického signálu a export CSV. |
 | `examples/verify_recordings.py` | Volitelný experiment s uživatelem poskytnutými MAT soubory specifického schématu. |
 | `tests/test_apnc.py` | Vstupní a funkční jednotkové testy. |
